@@ -4,3 +4,10 @@ Term-Paper-LaTeX-Template
 report.tex
 literature-review.md
 output/
+report.aux
+report.log
+report.out
+report.pdf
+report.fdb_latexmk
+report.fls
+report.toc
